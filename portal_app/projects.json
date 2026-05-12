@@ -4,8 +4,8 @@
     "emoji": "🔤",
     "description": "面向中文文本的分词、词性标注与基础词法分析 Web 应用。",
     "tech": ["Streamlit", "jieba", "Python"],
-    "demo_url": "https://placeholder.example.com/a1",
-    "github_url": "https://github.com/your-username/nlp-projects-showcase/tree/main/A1",
+    "demo_url": "",
+    "github_url": "https://github.com/jiangkeyao1220-ship-it/NLP-Portfolio/tree/main/A1",
     "category": "词法分析"
   },
   {
@@ -13,8 +13,8 @@
     "emoji": "🌳",
     "description": "展示依存句法、成分句法、句法歧义与核心论元提取结果。",
     "tech": ["Streamlit", "spaCy", "NLTK", "NetworkX"],
-    "demo_url": "https://placeholder.example.com/a2",
-    "github_url": "https://github.com/your-username/nlp-projects-showcase/tree/main/A2",
+    "demo_url": "",
+    "github_url": "https://github.com/jiangkeyao1220-ship-it/NLP-Portfolio/tree/main/A2",
     "category": "句法分析"
   },
   {
@@ -22,8 +22,8 @@
     "emoji": "🧠",
     "description": "集成 TF-IDF、LSA、Word2Vec、GloVe 与 FastText 的语义分析演示。",
     "tech": ["Streamlit", "scikit-learn", "gensim", "numpy"],
-    "demo_url": "https://placeholder.example.com/a3",
-    "github_url": "https://github.com/your-username/nlp-projects-showcase/tree/main/A3",
+    "demo_url": "",
+    "github_url": "https://github.com/jiangkeyao1220-ship-it/NLP-Portfolio/tree/main/A3",
     "category": "语义分析"
   },
   {
@@ -31,8 +31,8 @@
     "emoji": "🔎",
     "description": "覆盖词义消歧、上下文嵌入、语义角色标注与依存分析。",
     "tech": ["Streamlit", "BERT", "NLTK", "spaCy"],
-    "demo_url": "https://placeholder.example.com/a4",
-    "github_url": "https://github.com/your-username/nlp-projects-showcase/tree/main/A4",
+    "demo_url": "",
+    "github_url": "https://github.com/jiangkeyao1220-ship-it/NLP-Portfolio/tree/main/A4",
     "category": "深层语义"
   },
   {
@@ -40,8 +40,8 @@
     "emoji": "🧩",
     "description": "支持 EDU 分割、浅层篇章分析和指代消解的综合展示平台。",
     "tech": ["Streamlit", "spaCy", "NetworkX", "Python"],
-    "demo_url": "https://placeholder.example.com/a5",
-    "github_url": "https://github.com/your-username/nlp-projects-showcase/tree/main/A5",
+    "demo_url": "",
+    "github_url": "https://github.com/jiangkeyao1220-ship-it/NLP-Portfolio/tree/main/A5",
     "category": "篇章分析"
   },
   {
@@ -49,8 +49,8 @@
     "emoji": "⚙️",
     "description": "对比 n-gram、平滑、RNN-LM、BERT、GPT-2 与困惑度评估。",
     "tech": ["Streamlit", "PyTorch", "Transformers", "matplotlib"],
-    "demo_url": "https://placeholder.example.com/a6",
-    "github_url": "https://github.com/your-username/nlp-projects-showcase/tree/main/A6",
+    "demo_url": "",
+    "github_url": "https://github.com/jiangkeyao1220-ship-it/NLP-Portfolio/tree/main/A6",
     "category": "语言模型"
   },
   {
@@ -58,8 +58,8 @@
     "emoji": "🕸️",
     "description": "展示命名实体识别、关系抽取与知识图谱构建流程。",
     "tech": ["Streamlit", "spaCy", "NetworkX", "pyvis"],
-    "demo_url": "https://placeholder.example.com/a7",
-    "github_url": "https://github.com/your-username/nlp-projects-showcase/tree/main/A7",
+    "demo_url": "",
+    "github_url": "https://github.com/jiangkeyao1220-ship-it/NLP-Portfolio/tree/main/A7",
     "category": "信息抽取"
   },
   {
@@ -67,8 +67,8 @@
     "emoji": "🌐",
     "description": "提供神经机器翻译、规则直译对比与 BLEU 自动评测。",
     "tech": ["Streamlit", "Transformers", "Hugging Face", "sacrebleu"],
-    "demo_url": "https://placeholder.example.com/a8",
-    "github_url": "https://github.com/your-username/nlp-projects-showcase/tree/main/A8",
+    "demo_url": "",
+    "github_url": "https://github.com/jiangkeyao1220-ship-it/NLP-Portfolio/tree/main/A8",
     "category": "机器翻译"
   },
   {
@@ -76,8 +76,8 @@
     "emoji": "📊",
     "description": "支持单文本情感分析、显隐式情感识别与舆情监测展示。",
     "tech": ["Streamlit", "Transformers", "pandas", "Plotly"],
-    "demo_url": "https://placeholder.example.com/a9",
-    "github_url": "https://github.com/your-username/nlp-projects-showcase/tree/main/A9",
+    "demo_url": "",
+    "github_url": "https://github.com/jiangkeyao1220-ship-it/NLP-Portfolio/tree/main/A9",
     "category": "情感分析"
   }
 ]
