@@ -1,0 +1,5 @@
+streamlit
+jieba
+opencc-python-reimplemented
+pandas
+plotly
