@@ -4,7 +4,7 @@
     "emoji": "🔤",
     "description": "面向中文文本的分词、词性标注与基础词法分析 Web 应用。",
     "tech": ["Streamlit", "jieba", "Python"],
-    "demo_url": "https://nlp-portfolio-khschhocurqsgeai6ptxhn.streamlit.app/",
+    "demo_url": "https://nlp-portfolio-jxwwqpxnacglvm7hh8lxqm.streamlit.app/",
     "github_url": "https://github.com/jiangkeyao1220-ship-it/NLP-Portfolio/tree/main/A1",
     "category": "词法分析"
   },
@@ -76,7 +76,7 @@
     "emoji": "📊",
     "description": "支持单文本情感分析、显隐式情感识别与舆情监测展示。",
     "tech": ["Streamlit", "Transformers", "pandas", "Plotly"],
-    "demo_url": "",
+    "demo_url": "https://nlp-portfolio-zqt4ev7sjwlfrvk6vg6wsd.streamlit.app/",
     "github_url": "https://github.com/jiangkeyao1220-ship-it/NLP-Portfolio/tree/main/A9",
     "category": "情感分析"
   }
