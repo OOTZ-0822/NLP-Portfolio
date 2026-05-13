@@ -49,7 +49,7 @@
     "emoji": "⚙️",
     "description": "对比 n-gram、平滑、RNN-LM、BERT、GPT-2 与困惑度评估。",
     "tech": ["Streamlit", "PyTorch", "Transformers", "matplotlib"],
-    "demo_url": "https://nlp-portfolio-zknn3ljxtbn3jqbfewzx36.streamlit.app/",
+    "demo_url": "https://nlp-portfolio-penfyufc23qd5pllyzmpho.streamlit.app/",
     "github_url": "https://github.com/jiangkeyao1220-ship-it/NLP-Portfolio/tree/main/A6",
     "category": "语言模型"
   },
@@ -58,7 +58,7 @@
     "emoji": "🕸️",
     "description": "展示命名实体识别、关系抽取与知识图谱构建流程。",
     "tech": ["Streamlit", "spaCy", "NetworkX", "pyvis"],
-    "demo_url": "https://nlp-portfolio-dyblpg5bbnkqsbyxwxfmnt.streamlit.app/",
+    "demo_url": "https://nlp-portfolio-fbv3pm8s3b6vwkp3pbyxeq.streamlit.app/",
     "github_url": "https://github.com/jiangkeyao1220-ship-it/NLP-Portfolio/tree/main/A7",
     "category": "信息抽取"
   },
